@@ -1,6 +1,6 @@
 # Denys Sychov
 
-Senior Software Engineer in Dublin, Ireland, building backend APIs and AI agent tooling in .NET, Python and MCP.
+Senior Software Engineer in Dublin, Ireland, building AI agents and agentic workflows with LLMs, and the backend services they run on, in C#, .NET, Python and MCP.
 
 ## Selected work
 
